@@ -1,0 +1,7 @@
+# Terminal 1 (Backend on http://localhost:5000)
+cd backend
+npm run dev
+
+# Terminal 2 (Frontend on http://localhost:5173)
+cd frontend
+npm run dev
